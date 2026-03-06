@@ -1,0 +1,28 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1200" fill="#0F172A"/>
+  <rect width="1600" height="1200" fill="url(#bg)"/>
+  <circle cx="1210" cy="260" r="220" fill="#2563EB" fill-opacity="0.18"/>
+  <circle cx="360" cy="980" r="280" fill="#F97316" fill-opacity="0.16"/>
+  <circle cx="790" cy="560" r="238" stroke="#E2E8F0" stroke-opacity="0.2" stroke-width="2"/>
+  <circle cx="790" cy="560" r="180" stroke="#E2E8F0" stroke-opacity="0.14" stroke-width="2"/>
+  <circle cx="790" cy="560" r="120" stroke="#E2E8F0" stroke-opacity="0.1" stroke-width="2"/>
+  <path d="M790 322V230M1006 446L1086 400M1006 674L1086 720M790 798V890M574 674L494 720M574 446L494 400" stroke="#CBD5E1" stroke-opacity="0.65" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="790" cy="560" r="76" fill="#F8FAFC" fill-opacity="0.94"/>
+  <circle cx="790" cy="560" r="24" fill="#2563EB"/>
+  <circle cx="790" cy="230" r="22" fill="#F97316"/>
+  <circle cx="1086" cy="400" r="22" fill="#F97316"/>
+  <circle cx="1086" cy="720" r="22" fill="#F97316"/>
+  <circle cx="790" cy="890" r="22" fill="#F97316"/>
+  <circle cx="494" cy="720" r="22" fill="#F97316"/>
+  <circle cx="494" cy="400" r="22" fill="#F97316"/>
+  <text x="132" y="164" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="1.5">Artificial Intelligence</text>
+  <text x="132" y="226" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="28" font-weight="400">Machine learning, NLP, automation, and predictive systems.</text>
+  <text x="132" y="1048" fill="#F97316" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="6">PROBOX</text>
+  <defs>
+    <linearGradient id="bg" x1="214" y1="146" x2="1328" y2="1054" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="0.58" stop-color="#1E293B"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+</svg>
